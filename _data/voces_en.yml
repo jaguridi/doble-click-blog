@@ -158,6 +158,10 @@ cuatro-ia-cedieron-gao-informe-no-dice-cual:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
   guion: "a2a0aa029316"
+deepseek-paga-evaluacion-externa-riesgos-modelo:
+  voz: "Matilda (United States)"
+  motor: "ElevenLabs"
+  guion: "04020fe2feb3"
 delegacion-ia-uso-laboral:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
