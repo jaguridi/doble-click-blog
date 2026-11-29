@@ -242,6 +242,9 @@ cuatro-ia-cedieron-gao-informe-no-dice-cual:
 deepseek-modelo-abierto-region-debe-elegir:
   voz: "Virginia (Colombia)"
   motor: "ElevenLabs"
+deepseek-paga-evaluacion-externa-riesgos-modelo:
+  voz: "Catalina (Chile)"
+  motor: "ElevenLabs"
 delegacion-ia-uso-laboral:
   voz: "Andrés (Colombia)"
   motor: "ElevenLabs"
