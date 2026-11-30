@@ -1,0 +1,13 @@
+Twenty-one cryptographers formed a group to advise on what to do if an encryption system is broken. It is called the Cryptography Incident Review Group. Its members include Dan Boneh, of Stanford, Matthew Green, of Johns Hopkins, and Vinod Vaikuntanathan, of the Massachusetts Institute of Technology. All of them take part in a personal capacity.
+
+On its website, the group says it advises on how to disclose a break, how to notify those affected, and how to plan for resilience. Its first statement has not been published yet.
+
+According to the specialized outlet CyberScoop, it was announced on November twenty-ninth on the X network by Steve Weis, who works at Anthropic. Weis later clarified that the group is independent. The same outlet notes that no lab has confirmed a cryptographic breakthrough.
+
+The context is an announcement by Scott Aaronson. On November twenty-seventh he wrote on his blog that he has information about an upcoming breakthrough. According to him, the labs will soon publish a result in theoretical cryptanalysis, which studies how to break ciphers. According to Aaronson, that breakthrough will not put already deployed systems in immediate danger. That is his claim, and according to CyberScoop no lab has confirmed it.
+
+Now, our own reading. According to CyberScoop, the group's website does not make clear what criteria it uses to choose cases or where its authority comes from. That could leave national computer incident response teams without a known way to learn about a break before it is published. Their preparedness would be left in the hands of personal contacts, not a procedure.
+
+What we don't know yet is what the group's first statement will say and how far-reaching the cryptographic breakthrough will be if a lab does publish it.
+
+This was an automated Doble Click entry; please verify each story against its sources.
