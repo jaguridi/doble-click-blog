@@ -1,0 +1,13 @@
+Veintiún criptógrafos formaron un grupo para asesorar qué hacer si se rompe un sistema de cifrado. Se llama Cryptography Incident Review Group. Entre sus miembros están Dan Boneh, de Stanford, Matthew Green, de Johns Hopkins, y Vinod Vaikuntanathan, del Instituto Tecnológico de Massachusetts. Todos participan a título personal.
+
+En su sitio, el grupo dice que asesora sobre cómo divulgar una ruptura, cómo avisar a los afectados y cómo planificar la resiliencia. Su primera declaración todavía no está publicada.
+
+Según el medio especializado CyberScoop, lo anunció el veintinueve de noviembre en la red X Steve Weis, que trabaja en Anthropic. Weis aclaró después que el grupo es independiente. El mismo medio señala que ningún laboratorio ha confirmado un avance criptográfico.
+
+El contexto es un anuncio de Scott Aaronson. El veintisiete de noviembre escribió en su blog que tiene información sobre un avance próximo. Según él, los laboratorios publicarán pronto un resultado en criptoanálisis teórico, que estudia cómo romper cifrados. Según Aaronson, ese avance no pondrá en peligro inmediato los sistemas ya desplegados. Es su afirmación, y según CyberScoop ningún laboratorio la ha confirmado.
+
+Ahora, una lectura nuestra. Según CyberScoop, el sitio del grupo no aclara con qué criterio elige los casos ni de dónde viene su autoridad. Eso podría dejar a los equipos nacionales de respuesta a incidentes informáticos sin una vía conocida para enterarse de una ruptura antes de que se publique. Su preparación quedaría en manos de contactos personales, no de un procedimiento.
+
+Lo que falta saber es qué dirá la primera declaración del grupo y qué alcance tendrá el avance criptográfico si algún laboratorio llega a publicarlo.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
