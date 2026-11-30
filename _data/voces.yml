@@ -236,6 +236,9 @@ contraloria-chile-pide-texto-acuerdo-openai:
 copilot-cobro-token-facturas-latam:
   voz: "Lorenzo (Chile)"
   motor: "Microsoft Azure"
+criptografos-grupo-divulgar-rupturas-cifrado:
+  voz: "Virginia (Colombia)"
+  motor: "ElevenLabs"
 cuatro-ia-cedieron-gao-informe-no-dice-cual:
   voz: "Andrés (Colombia)"
   motor: "ElevenLabs"
