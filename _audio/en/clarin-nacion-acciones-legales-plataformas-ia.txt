@@ -1,0 +1,15 @@
+Two of Argentina's largest newspapers, Clarín and La Nación, have taken legal action against the major artificial intelligence platforms.
+
+Clarín announced it on November twenty-eighth in its own article. According to the newspaper, the platforms use its content without authorization or payment to train models, update information and answer their users. Clarín says it has more than seven hundred thousand digital subscribers. It did not say which companies it is acting against or before which court.
+
+La Nación took similar action to seek financial compensation, according to the Association of Argentine Journalistic Entities, which brought both cases together on November thirtieth. The defendants are not known either. It is worth keeping in mind: for now, all the information comes from the newspapers themselves and from that association.
+
+The same association recalls a precedent. In August, Editorial Perfil sued OpenAI, Microsoft and an Argentine subsidiary, for copyright infringement, unfair competition and abuse of a dominant position.
+
+That local subsidiary is, in our reading, the detail that could carry the most weight. If an Argentine court lets that case proceed, the country's media would have a way to litigate there, without depending on United States courts. It is a possibility, not a fact.
+
+What we don't know yet is which companies Clarín and La Nación are targeting, before which court, and what stage the Perfil case is at.
+
+In other news, Dario Amodei wrote that Anthropic is delaying pretraining of its next model by at least six weeks. And Canada detected unauthorized activity on its government's networks, which it attributes to attackers using artificial intelligence tools.
+
+This was an automated Doble Click entry; please verify each story against its sources.
