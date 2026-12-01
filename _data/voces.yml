@@ -203,6 +203,9 @@ china-propone-controlar-exportacion-grandes-modelos-ia:
 china-waico-gobernanza-ia-america-latina:
   voz: "Lorenzo (Chile)"
   motor: "Microsoft Azure"
+clarin-nacion-acciones-legales-plataformas-ia:
+  voz: "Cristian (Chile)"
+  motor: "ElevenLabs"
 claude-formaliza-teorema-fermat-once-dias:
   voz: "Virginia (Colombia)"
   motor: "ElevenLabs"
