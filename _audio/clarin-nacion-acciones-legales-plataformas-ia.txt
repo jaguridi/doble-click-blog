@@ -1,0 +1,15 @@
+Dos de los diarios más grandes de Argentina, Clarín y La Nación, iniciaron acciones legales contra las grandes plataformas de inteligencia artificial.
+
+Clarín lo anunció el veintiocho de noviembre en una nota propia. Según el diario, las plataformas usan sus contenidos sin autorización ni pago para entrenar modelos, actualizar información y responder a sus usuarios. Clarín dice tener más de setecientos mil suscriptores digitales. No dijo contra qué empresas actúa ni ante qué tribunal.
+
+La Nación inició acciones similares para pedir una compensación económica, según la Asociación de Entidades Periodísticas Argentinas, que reunió ambos casos el treinta de noviembre. Tampoco se conocen los demandados. Hay que tenerlo presente: por ahora, toda la información viene de los propios diarios y de esa asociación.
+
+La misma asociación recuerda un antecedente. En agosto, Editorial Perfil demandó a OpenAI, a Microsoft y a una filial argentina, por derechos de autor, competencia desleal y abuso de posición dominante.
+
+Esa filial local es, en nuestra interpretación, el dato que podría pesar más. Si un tribunal argentino da curso a esa causa, los medios del país tendrían una vía para litigar allí, sin depender de tribunales de Estados Unidos. Es una posibilidad, no un hecho.
+
+Queda por saber contra qué empresas se dirigen Clarín y La Nación, ante qué tribunal y en qué estado está la causa de Perfil.
+
+En otras noticias, Dario Amodei escribió que Anthropic retrasa al menos seis semanas el preentrenamiento de su próximo modelo. Y Canadá detectó actividad no autorizada en redes de su gobierno, que atribuye a atacantes con herramientas de inteligencia artificial.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
