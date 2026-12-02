@@ -1,0 +1,11 @@
+Un grupo independiente de criptógrafos concluyó que los nuevos algoritmos publicados por Anthropic no ponen en riesgo dos estándares de cifrado del instituto de normas técnicas de Estados Unidos.
+
+Anthropic subió a su repositorio cuatro artículos sobre retículos, un tipo de problema matemático. En ellos se apoya la criptografía pensada para resistir a las futuras computadoras cuánticas. Según la propia empresa, los resultados los descubrió un modelo Claude interno de investigación. El primer artículo describe algoritmos cuánticos que resuelven ciertas instancias de un problema llamado Module LWE. Ese problema sostiene a los estándares ML KEM y ML DSA, que protegen claves y firmas digitales.
+
+El mismo artículo reconoce que esos algoritmos no son prácticos para los parámetros de ambos estándares. El grupo de criptógrafos, conocido como CIRG, recibió los resultados el dieciséis de noviembre y publicó su evaluación el treinta. Según el grupo, el ataque exige mucho más cómputo que los mejores ataques ya conocidos. Su recomendación es seguir con la migración a la criptografía poscuántica.
+
+Hay un detalle técnico con consecuencias. Las pruebas vienen escritas en Lean 4, un lenguaje donde un programa revisa cada paso de una demostración, y la formalización la escribieron modelos de IA. Pero el repositorio advierte que decidir si cada enunciado formal corresponde al artículo queda en manos del lector. Nuestra interpretación es que la revisión experta podría concentrarse ahora en esa traducción, porque un enunciado mal planteado pasaría la verificación sin que el programa lo note.
+
+Lo que falta saber es si criptógrafos independientes confirmarán que la formalización y los artículos coinciden.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
