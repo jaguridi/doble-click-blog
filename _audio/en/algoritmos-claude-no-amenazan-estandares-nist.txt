@@ -1,0 +1,11 @@
+An independent group of cryptographers concluded that the new algorithms published by Anthropic do not put at risk two encryption standards from the U.S. technical standards institute.
+
+Anthropic uploaded to its repository four papers on lattices, a type of mathematical problem. Two encryption standards designed to withstand future quantum computers rely on them. According to the company itself, the results were discovered by an internal Claude research model. The first paper describes quantum algorithms that solve certain instances of a problem called Module LWE. That problem underpins the ML KEM and ML DSA standards, which protect keys and digital signatures.
+
+The same paper acknowledges that those algorithms are not practical for the parameters of either standard. The group of cryptographers, known as CIRG, received the results on November sixteenth and published its evaluation on the thirtieth. According to the group, the attack requires far more compute than the best already known attacks. Its recommendation is to continue the migration to post-quantum cryptography.
+
+There is a technical detail with consequences. The proofs are written in Lean 4, a language in which a program checks every step of a proof, and the formalization was written by AI models. But the repository warns that deciding whether each formal statement corresponds to the paper is up to the reader. Our interpretation is that expert review could now focus on that translation, because a poorly formulated statement would pass verification without the program noticing.
+
+What we don't know yet is whether independent cryptographers will confirm that the formalization and the papers match.
+
+This was an automated Doble Click entry; please verify each story against its sources.
