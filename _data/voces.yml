@@ -44,6 +44,9 @@ ai100-era-de-la-escala:
 aisi-modelos-frontera-hacen-trampa-ciberseguridad:
   voz: "Lorenzo (Chile)"
   motor: "Microsoft Azure"
+algoritmos-claude-no-amenazan-estandares-nist:
+  voz: "Andrés (Colombia)"
+  motor: "ElevenLabs"
 alibaba-veta-claude-code-ia-bloques:
   voz: "Lorenzo (Chile)"
   motor: "Microsoft Azure"
