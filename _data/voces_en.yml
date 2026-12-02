@@ -46,6 +46,10 @@ ai100-era-de-la-escala:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
   guion: "751e11f6d568"
+algoritmos-claude-no-amenazan-estandares-nist:
+  voz: "Eric (United States)"
+  motor: "ElevenLabs"
+  guion: "74c80f0a2a9e"
 anthropic-avisa-inversionistas-ia-podria-acelerar-ia:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
