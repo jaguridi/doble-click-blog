@@ -1,0 +1,13 @@
+La Agencia de Seguridad Nacional de Estados Unidos pidió acelerar de inmediato la migración a criptografía poscuántica. Son algoritmos pensados para que una futura computadora cuántica no pueda descifrar datos ni falsificar firmas digitales.
+
+El aviso, de siete páginas, está fechado el uno de diciembre y se dirige a dueños, operadores y proveedores de sistemas de seguridad nacional. Su contenido se conoce por el medio VentureBeat, que leyó el documento.
+
+Al día siguiente, esa agencia, la agencia federal de ciberseguridad y la Oficina del Director Nacional de Ciberseguridad publicaron una declaración conjunta. Según las agencias, empresas estadounidenses de inteligencia artificial les comunicaron descubrimientos que afectan la seguridad de parte de la criptografía en uso. Tras evaluarlos con esas empresas, concluyen que no son una amenaza inmediata y generalizada.
+
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldaron la guía. Dicen que trabajarán para apoyar a organizaciones y gobiernos en el cambio. En el Reino Unido, el centro nacional de ciberseguridad pidió cumplir sus plazos, con las acciones prioritarias completas al uno de enero de dos mil treinta y uno.
+
+Nuestra interpretación es que la urgencia parece responder al tiempo que toma reemplazar el cifrado, más que a un riesgo presente. Para un banco o un ministerio fuera de Estados Unidos, parte de la migración podría llegar como actualización de sus proveedores. Sus sistemas propios seguirían dependiendo de cada organización y del calendario de su gobierno.
+
+Falta saber qué partes de la criptografía en uso alcanzan esos descubrimientos, y si otros gobiernos revisarán sus propios plazos.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
