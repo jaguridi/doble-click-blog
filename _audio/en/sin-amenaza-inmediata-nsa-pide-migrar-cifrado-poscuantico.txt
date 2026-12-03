@@ -1,0 +1,13 @@
+The US National Security Agency called for immediately accelerating the migration to post-quantum cryptography. These are algorithms designed so that a future quantum computer cannot decrypt data or forge digital signatures.
+
+The advisory, seven pages long, is dated December first and is addressed to owners, operators and vendors of national security systems. Its content is known through the outlet VentureBeat, which read the document.
+
+The next day, that agency, the federal cybersecurity agency and the Office of the National Cyber Director published a joint statement. According to the agencies, US artificial intelligence companies reported to them discoveries that affect the security of part of the cryptography in use. After evaluating them with those companies, they conclude that they are not an immediate and widespread threat.
+
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance. They say they will work to support organizations and governments in the change. In the United Kingdom, the National Cyber Security Centre called for meeting its deadlines, with priority actions completed by January first, 2031.
+
+Our interpretation is that the urgency seems to respond to the time it takes to replace encryption, more than to a present risk. For a bank or a ministry outside the United States, part of the migration could arrive as an update from their vendors. Their own systems would still depend on each organization and on its government's timeline.
+
+What we don't know yet is which parts of the cryptography in use those discoveries reach, and whether other governments will review their own deadlines.
+
+This was an automated Doble Click entry; please verify each story against its sources.
