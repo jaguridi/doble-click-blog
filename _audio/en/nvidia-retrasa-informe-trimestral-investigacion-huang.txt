@@ -1,0 +1,11 @@
+Nvidia, the largest maker of chips for artificial intelligence, did not file on time its report for the quarter ended October twenty-fifth. It informed the U.S. Securities and Exchange Commission, the securities regulator, on December fourth, with a notice of late filing form.
+
+The cause, according to the company itself, is the independent investigation its board opened on November eighth. That investigation examines the relationship of Jensen Huang, its chief executive, with a former executive of the company Megaspeed, and includes possible violations of chip export controls.
+
+In the same notice, Nvidia acknowledges material weaknesses in its internal control over financial reporting. The document says that senior management did not set an appropriate tone and did not disclose its relationships as its code of conduct requires. The company also determined that its conclusion on the effectiveness of that control as of January twenty-fifth of this year should no longer be relied upon. Nor should the report by the firm PwC on it. It is also reviewing certain shipments of controlled products in Taiwan. At the same time, Nvidia states that its prior financial statements contain no errors.
+
+One possible interpretation, which the document does not make: the declared failure points to the conduct of senior management, rather than to the figures. If that is confirmed, the fix would depend on corporate governance and not on redoing balance sheets.
+
+What we don't know yet is when Nvidia will file the pending report, what the board's investigation will conclude, and what the outcome of the review of shipments in Taiwan will be.
+
+This was an automated Doble Click entry; please verify each story against its sources.
