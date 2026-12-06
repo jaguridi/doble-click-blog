@@ -338,6 +338,10 @@ ocde-experimentacion-ia-gobierno:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
   guion: "65520af98093"
+openai-anthropic-adelantan-2027-cifrado-poscuantico:
+  voz: "Eric (United States)"
+  motor: "ElevenLabs"
+  guion: "8862345932da"
 openai-cierra-red-rusa-falso-centro-estudios:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
