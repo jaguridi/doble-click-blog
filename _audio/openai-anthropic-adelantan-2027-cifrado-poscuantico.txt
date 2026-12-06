@@ -1,0 +1,13 @@
+OpenAI y Anthropic, dos laboratorios de inteligencia artificial, publicaron el cinco de diciembre una declaración conjunta. Dicen que sus investigadores, al probar modelos que todavía no lanzan, encontraron por separado debilidades en parte de la criptografía que protege internet.
+
+Según las propias empresas, esas debilidades están en la matemática subyacente de ciertos sistemas de cifrado. Afirman que no afectan los estándares poscuánticos del instituto de normas técnicas de Estados Unidos y que no son una amenaza inmediata para el público. También dicen que avisaron de inmediato al gobierno estadounidense y que acordaron con él qué contar y cuándo.
+
+La decisión concreta es de calendario. Las dos empresas adelantan al primer semestre de dos mil veintisiete la migración de sus propios sistemas a criptografía poscuántica, que tenían prevista para dentro de varios años. Los sistemas críticos terminarían antes. La criptografía poscuántica usa algoritmos pensados para resistir a futuras computadoras cuánticas.
+
+Hay un límite importante. Las empresas no publicarán sus métodos ni las fechas exactas de los hallazgos. Eso significa que la afirmación de que no hay amenaza inmediata solo la pueden contrastar ellas mismas y el gobierno de Estados Unidos. Un criptógrafo independiente, o un equipo de respuesta a incidentes de otro país, no tiene acceso a los métodos para comprobarla.
+
+Una interpretación posible: si dos de los laboratorios que hicieron los hallazgos mueven su propio plazo, quienes dependen de sus servicios podrían tener razones para revisar el suyo.
+
+Queda por saber qué sistemas de cifrado concretos alcanzan estas debilidades y cuándo terminarán las empresas de migrar sus sistemas críticos.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
