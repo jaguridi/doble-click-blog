@@ -1,0 +1,13 @@
+OpenAI and Anthropic, two artificial intelligence labs, published a joint statement on December fifth. They say their researchers, while testing models they have not yet released, separately found weaknesses in part of the cryptography that protects the internet.
+
+According to the companies themselves, those weaknesses lie in the underlying mathematics of certain encryption systems. They state that the weaknesses do not affect the post-quantum standards of the United States technical standards institute, and that they are not an immediate threat to the public. They also say they immediately informed the U.S. government and agreed with it on what to disclose and when.
+
+The concrete decision is about timing. The two companies are moving up to the first half of 2027 the migration of their own systems to post-quantum cryptography, which they had planned for several years from now. Critical systems would be finished sooner. Post-quantum cryptography uses algorithms designed to withstand future quantum computers.
+
+There is an important limit. The companies will not publish their methods or the exact dates of the findings. That means the claim that there is no immediate threat can only be checked by the companies themselves and the United States government. An independent cryptographer, or an incident response team in another country, has no access to the methods to verify it.
+
+One possible interpretation: if two of the labs that made the findings move their own deadline, those who depend on their services may have reasons to review theirs.
+
+What we don't know yet is which specific encryption systems these weaknesses reach, and when the companies will finish migrating their critical systems.
+
+This was an automated Doble Click entry; please verify each story against its sources.
