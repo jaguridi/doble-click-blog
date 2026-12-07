@@ -1,0 +1,13 @@
+The United States attorney general, Todd Blanche, said the Justice Department has no evidence that Nvidia is violating criminal laws. He also called it a good corporate citizen. He said so on December sixth on the program Meet the Press, according to the network NBC News.
+
+Blanche added that, from what he saw at the Senate hearing, neither Nvidia nor its chief executive, Jensen Huang, broke the law. He did not, however, rule out prosecutors talking with Huang.
+
+According to NBC, the Justice Department is running several investigations into how companies that buy products from Nvidia take them to China. Blanche said those companies have to lie to Nvidia, with false documents and fabricated photographs. The same outlet had reported that Nvidia received subpoenas as a witness in an investigation into the companies Megaspeed and Super Micro.
+
+What changes? This is our reading, not a confirmed fact. If the investigations follow the line the attorney general describes, criminal risk would weigh on integrators and resellers, and Nvidia would appear as the deceived party. As long as there are no charges against specific buyers, that remains a hypothesis. Also, the attorney general's statement is known through the press, not through an official document.
+
+Another front remains open. On December fourth, Nvidia reported material weaknesses in its control over financial reporting to the commission that regulates the United States stock market. We don't yet know how it will fix them, or whether prosecutors will end up talking with Huang.
+
+In the region, Mexico's president, Claudia Sheinbaum, announced forums to discuss artificial intelligence regulation in 2027, still with no date or venue.
+
+This was an automated Doble Click entry; please verify each story against its sources.
