@@ -1,0 +1,13 @@
+Mercado Libre is asking the artificial intelligence agents of OpenAI, Anthropic, Perplexity and Amazon not to enter any of its pages.
+
+The instruction is in the file called robots dot t x t, where a site tells automated programs which pages they should not visit. It appears the same way on the sites for Argentina, Brazil and Mexico. That file does not prevent access: each program decides whether to respect it.
+
+The Argentine outlet Letra P reported the change on December fifth, after a test by its newsroom. Its story does not say since when the rule has been in force, and it carries no statement from the company. According to the same outlet, chief executive Ariel Szarfsztejn said in November that, for now, they will not hand over their inventory to external platforms.
+
+The rule works with names: it excludes programs that present themselves as crawlers from those labs. According to Letra P, the Uruguayan startup Zapia shops on Mercado Libre by browsing as a person would, so the instruction does not reach it. As this blog's own interpretation, its continuity, and that of similar services, would depend on Mercado Libre not moving from asking to blocking with technical measures.
+
+Open questions remain. We don't know since when the instruction has been in force, whether the named labs respect it, or whether the company will add a technical block.
+
+In Brazil, the Human Rights Committee of the Chamber of Deputies has scheduled a hearing for this Tuesday, December eighth, at four in the afternoon. It will address the regulation of artificial intelligence. It is expected to include bill 2338 of 2023.
+
+This was an automated Doble Click entry; please verify each story against its sources.
