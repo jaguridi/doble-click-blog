@@ -1,0 +1,13 @@
+Mercado Libre pide a los agentes de inteligencia artificial de OpenAI, Anthropic, Perplexity y Amazon que no entren a ninguna de sus páginas.
+
+La instrucción está en el archivo llamado robots punto t x t, donde un sitio indica a los programas automáticos qué páginas no deben visitar. Aparece igual en los sitios de Argentina, Brasil y México. Ese archivo no impide el acceso: cada programa decide si lo respeta.
+
+El medio argentino Letra P informó el cambio el cinco de diciembre, tras una prueba de su redacción. Su nota no dice desde cuándo rige la regla y no trae una declaración de la empresa. Según el mismo medio, el director ejecutivo Ariel Szarfsztejn dijo en noviembre que, por ahora, no entregarán su inventario a plataformas externas.
+
+La regla funciona con nombres: excluye a los programas que se presentan como rastreadores de esos laboratorios. Según Letra P, la startup uruguaya Zapia compra en Mercado Libre navegando como lo haría una persona, así que la instrucción no la alcanza. Como interpretación de este blog, su continuidad, y la de servicios parecidos, dependería de que Mercado Libre no pase de pedir a bloquear con medidas técnicas.
+
+Quedan preguntas abiertas. No se sabe desde cuándo rige la instrucción, si los laboratorios nombrados la respetan ni si la empresa sumará un bloqueo técnico.
+
+En Brasil, la Comisión de Derechos Humanos de la Cámara de Diputados prevé una audiencia para este martes ocho de diciembre, a las cuatro de la tarde. Tratará la regulación de la inteligencia artificial. Debe incluir el proyecto de ley dos mil trescientos treinta y ocho de dos mil veintitrés.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
