@@ -1,0 +1,11 @@
+La fiscalía federal del Distrito Sur de Nueva York sumó un tercer acusado al caso de servidores con chips de Nvidia desviados a China. Se trata de Shuwei Shao. Según el documento judicial, trabajaba para Megaspeed, una empresa de Singapur, y es dueño de una empresa electrónica china afiliada a ella y a las fuerzas armadas chinas.
+
+Los otros dos acusados, Yih-Shyan Liaw y Ruei-Tsang Chang, trabajaban para un fabricante estadounidense de servidores que la acusación no nombra. Enfrentan cargos desde el diecisiete de marzo, por unos dos mil quinientos millones de dólares en servidores. Los cargos contra los tres son violación del control de exportaciones, contrabando y fraude contra Estados Unidos. El sitio TechCrunch informó el caso el ocho de diciembre.
+
+El detalle más concreto está en las fechas. El fabricante retuvo los pedidos de Megaspeed en febrero de dos mil veinticinco, y Nvidia puso a esa empresa en su lista de no venta en junio. Según la fiscalía, los pedidos continuaron bajo el nombre de otra empresa del sudeste asiático, con ayuda de empleados del propio fabricante.
+
+Nuestra interpretación es que un bloqueo por nombre protege poco si nadie verifica quién recibe el equipo al final. Eso importa a los clientes y reguladores que confían en esos controles. Conviene recordar que son acusaciones, y que todavía deben probarse en un juicio.
+
+Queda por saber qué fabricante empleaba a Liaw y a Chang, y quiénes son los conglomerados chinos que la acusación menciona como destinatarios sin identificarlos. Uno de ellos figura desde junio en el registro de empresas militares chinas del gobierno estadounidense.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
