@@ -659,6 +659,9 @@ tres-salvaguardas-armas-autonomas-quince-horas:
 tribunal-avala-pentagono-excluya-anthropic:
   voz: "Catalina (Chile)"
   motor: "ElevenLabs"
+tributo-grandes-tecnologicas-pasa-camara-brasil:
+  voz: "Andrés (Colombia)"
+  motor: "ElevenLabs"
 ue-eeuu-modelos-opuestos-gobernanza-ia:
   voz: "Salomé (Colombia)"
   motor: "Microsoft Azure"
