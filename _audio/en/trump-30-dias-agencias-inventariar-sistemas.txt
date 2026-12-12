@@ -1,0 +1,13 @@
+On December 11, Donald Trump signed a national security presidential memorandum, number nineteen, on cybersecurity in what its title calls the era of superintelligence.
+
+The document, published by the White House, gives each federal civilian agency thirty days to list its internet-exposed computer and operational systems. After that, they have ninety days to assess their risk, using superintelligence models and tools where appropriate. They must also present a plan to retire or replace obsolete systems within twelve months, subject to budget.
+
+The memorandum also addresses the incentives to report flaws. It calls for limiting the regulatory consequences for anyone who reports vulnerabilities and incidents in good faith, and for creating conditional relief from civil penalties for those who fix them promptly.
+
+The part that could reach furthest is money. Within sixty days, the Assistant to the President for Homeland Security must review federal funding programs with a view to making them conditional on minimum cybersecurity practices. This is our reading, not a fact from the document: if that review ends in requirements, recipients of federal funds could have to demonstrate those practices to keep receiving them.
+
+What we don't know yet is which programs will be made conditional, which practices will be required, and what budget agencies will have to meet their deadlines.
+
+In the region, Brazil published a decree that, according to the specialized outlet Teletime, bars hosting data from federal bodies in private clouds, with exceptions. And in Colombia, the telecommunications regulator proposed that users be told when an artificial intelligence is serving them. Its public consultation closes on December twenty-ninth.
+
+This was an automated Doble Click entry; please verify each story against its sources.
