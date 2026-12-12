@@ -1,0 +1,13 @@
+Donald Trump firmó el 11 de diciembre un memorando presidencial de seguridad nacional, el número diecinueve, sobre ciberseguridad en lo que su título llama la era de la superinteligencia.
+
+El documento, publicado por la Casa Blanca, da treinta días a cada agencia civil federal para listar sus sistemas informáticos y operacionales expuestos a internet. Después tienen noventa días para evaluar su riesgo, usando modelos y herramientas de superinteligencia cuando corresponda. También deben presentar un plan para retirar o reemplazar los sistemas obsoletos en un plazo de doce meses, sujeto a presupuesto.
+
+El memorando toca además los incentivos para avisar de fallas. Pide limitar las consecuencias regulatorias para quien reporte de buena fe vulnerabilidades e incidentes, y crear alivios condicionales de multas civiles para quien los corrija pronto.
+
+La parte que puede llegar más lejos es el dinero. En sesenta días, el asesor presidencial de Seguridad Interna debe revisar los programas federales de financiamiento para condicionarlos a prácticas mínimas de ciberseguridad. Esta es una lectura nuestra, no un hecho del documento: si esa revisión termina en requisitos, quienes reciben fondos federales podrían tener que demostrar esas prácticas para seguir recibiéndolos.
+
+Lo que falta saber es qué programas quedarán condicionados, qué prácticas se exigirán y con qué presupuesto contarán las agencias para cumplir sus plazos.
+
+En la región, Brasil publicó un decreto que, según el medio especializado Teletime, impide alojar datos de los órganos federales en nubes privadas, con excepciones. Y en Colombia, el regulador de telecomunicaciones propuso que los usuarios sepan cuándo los atiende una inteligencia artificial. Su consulta pública cierra el veintinueve de diciembre.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
