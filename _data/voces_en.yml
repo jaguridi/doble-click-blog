@@ -122,6 +122,10 @@ brasil-pone-docente-entre-ia-alumnos:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
   guion: "d0264fa82ded"
+brasil-proyecto-pide-energia-limpia-centros-datos:
+  voz: "Matilda (United States)"
+  motor: "ElevenLabs"
+  guion: "bf39e1759b67"
 brasil-regular-ia-trabajo:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
