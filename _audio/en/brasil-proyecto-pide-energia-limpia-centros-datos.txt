@@ -1,0 +1,11 @@
+In Brazil, a bill in the Senate seeks to set energy targets for data centers.
+
+Senator Vanderlan Cardoso presented a substitute text in the Science and Technology Committee on December ninth, according to the specialized outlet Teletime. The original bill regulated only data centers for artificial intelligence.
+
+The figures come from the text published by the Senate. From one hundred twenty kilowatts of power in computing equipment, an operator would have two years to cover sixty percent of its electricity with renewable or low-emission sources. By 2035, that share rises to ninety percent. In new centers, for every unit of energy used by the equipment, the building may spend at most zero point four more. Fines can reach five percent of annual gross revenue.
+
+There is a link to taxes. Those who meet the targets will be able to join Redata, a special tax regime for the sector. And one of the planned penalties is suspending tax incentives. Our interpretation is that, for an artificial intelligence operator that has that regime, the energy target could weigh as much as the price of electricity.
+
+According to Teletime, the threshold also covers the equipment rooms of telecommunications companies, with no rules of their own for them. The bill is still awaiting a public hearing in the committee, which decides without going to the full Senate. In addition, the text does not name a regulator: who will receive the energy and water reports will be defined by a regulation.
+
+This was an automated Doble Click entry; please verify each story against its sources.
