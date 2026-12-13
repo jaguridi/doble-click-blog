@@ -1,0 +1,11 @@
+En Brasil, un proyecto de ley en el Senado quiere fijar metas de energía para los centros de datos.
+
+El senador Vanderlan Cardoso presentó el nueve de diciembre un texto sustitutivo en la Comisión de Ciencia y Tecnología, según el medio especializado Teletime. El proyecto original regulaba solo centros de datos para inteligencia artificial.
+
+Las cifras salen del texto publicado por el Senado. Desde ciento veinte kilovatios de potencia en equipos informáticos, un operador tendría dos años para cubrir el sesenta por ciento de su electricidad con fuentes renovables o de baja emisión. Hacia el año dos mil treinta y cinco, esa proporción sube al noventa por ciento. En los centros nuevos, por cada unidad de energía de los equipos, el edificio podrá gastar como máximo cero coma cuatro adicional. Las multas pueden llegar al cinco por ciento de la facturación bruta anual.
+
+Hay un vínculo con los impuestos. Quien cumpla las metas podrá acogerse al Redata, un régimen especial de tributación para el sector. Y una de las sanciones previstas es suspender incentivos fiscales. Nuestra interpretación es que, para una empresa de inteligencia artificial que cuente con ese régimen, la meta energética podría pesar tanto como el precio de la electricidad.
+
+Según Teletime, el umbral alcanza también los cuartos de equipos de las empresas de telecomunicaciones, sin reglas propias para ellas. El proyecto todavía espera una audiencia pública en la comisión, que decide sin pasar por el pleno del Senado. Además, el texto no nombra un regulador: quién recibirá los informes de energía y agua lo definirá un reglamento.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
