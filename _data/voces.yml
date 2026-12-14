@@ -176,6 +176,9 @@ brasil-regular-ia-trabajo:
 brasil-vota-marco-ia-latam:
   voz: "Salomé (Colombia)"
   motor: "Microsoft Azure"
+cade-cobro-meta-asistentes-ia-repite-veto:
+  voz: "Andrés (Colombia)"
+  motor: "ElevenLabs"
 california-dos-meses-apagado-emergencia-ia:
   voz: "Cristian (Chile)"
   motor: "ElevenLabs"
