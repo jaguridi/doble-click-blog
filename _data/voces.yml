@@ -557,6 +557,9 @@ openai-investigadores-quien-califica-ciencia:
 openai-lanza-astra-admite-menos-monitoreable:
   voz: "Andrés (Colombia)"
   motor: "ElevenLabs"
+openai-limites-ia-que-mejora-ia:
+  voz: "Catalina (Chile)"
+  motor: "ElevenLabs"
 openai-marca-texto-chatgpt-europa-sinonimos-debilitan:
   voz: "Cristian (Chile)"
   motor: "ElevenLabs"
