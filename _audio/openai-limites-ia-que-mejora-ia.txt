@@ -1,0 +1,11 @@
+OpenAI publicó el catorce de diciembre un texto de su jefe de alineamiento, Kai Chen, sobre la llamada automejora recursiva. La empresa la define como un ciclo cerrado: sistemas de inteligencia artificial que diseñan, entrenan y usan nuevas generaciones de modelos. Todo eso, sin que personas evalúen esa investigación ni decidan qué resultados adoptar. OpenAI afirma que no persigue esa versión completa.
+
+Lo que propone en cambio son controles humanos. Antes de llevar un método al entrenamiento a gran escala, un responsable de la empresa tendrá que presentar la evidencia experimental y responder preguntas de investigadores expertos. Entrenar o desplegar los sistemas resultantes exigirá documentos de seguridad revisados por personas, y quienes los firman declaran entender las protecciones que exigen. OpenAI también cambió el nombre de un equipo llamado RSI, que ahora se llama Research Intelligence.
+
+¿Qué cambia con esto? Una interpretación posible es que el control queda dentro de la empresa. Según el propio texto, ante una falla grave, averiguar qué pasó toca a sus responsables internos. Las reglas sobre el ritmo de desarrollo que pide se acordarían entre empresas, y el documento no menciona a reguladores. Por eso, cualquier persona de fuera depende de lo que OpenAI decida publicar para saber si esta revisión frenó algún entrenamiento.
+
+Queda pendiente un dato. OpenAI dice que desarrolla métricas para medir cuánto entienden sus investigadores el trabajo que hacen con ayuda de la inteligencia artificial. Falta saber si las publicará, y si otros laboratorios aceptarán reglas comunes.
+
+En Brasil, setenta entidades pidieron más tiempo antes de que la Cámara vote el marco legal de inteligencia artificial, según el medio Teletime.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
