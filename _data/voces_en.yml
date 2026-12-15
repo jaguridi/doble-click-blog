@@ -130,6 +130,10 @@ brasil-regular-ia-trabajo:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
   guion: "610f0367362b"
+cade-cobro-meta-asistentes-ia-repite-veto:
+  voz: "Eric (United States)"
+  motor: "ElevenLabs"
+  guion: "40c73cf2cc67"
 capacitacion-ia-atlanta:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
@@ -362,6 +366,10 @@ openai-cierra-red-rusa-falso-centro-estudios:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
   guion: "e2f7ba80bd01"
+openai-limites-ia-que-mejora-ia:
+  voz: "Matilda (United States)"
+  motor: "ElevenLabs"
+  guion: "0f6fbbf7d3c8"
 openai-marca-texto-chatgpt-europa-sinonimos-debilitan:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
