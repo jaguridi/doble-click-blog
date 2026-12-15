@@ -1,0 +1,11 @@
+On December fourteenth, OpenAI published a text by its head of alignment, Kai Chen, on so-called recursive self-improvement. The company defines it as a closed loop: artificial intelligence systems that design, train and use new generations of models. All of that, without people evaluating that research or deciding which results to adopt. OpenAI states that it is not pursuing that full version.
+
+What it proposes instead are human controls. Before taking a method to large-scale training, a company lead will have to present the experimental evidence and answer questions from expert researchers. Training or deploying the resulting systems will require safety documents reviewed by people, and those who sign them declare that they understand the safeguards they require. OpenAI also changed the name of a team called RSI, which is now called Research Intelligence.
+
+What changes with this? One possible interpretation is that control stays inside the company. According to the text itself, in the event of a serious failure, finding out what happened falls to its internal leads. The rules on the pace of development that it calls for would be agreed among companies, and the document does not mention regulators. That is why anyone outside depends on what OpenAI decides to publish to know whether this review ever stopped a training run.
+
+One piece of information is still pending. OpenAI says it is developing metrics to measure how well its researchers understand the work they do with the help of artificial intelligence. It remains to be seen whether it will publish them, and whether other labs will accept common rules.
+
+In Brazil, seventy organizations asked for more time before the Chamber votes on the artificial intelligence legal framework, according to the outlet Teletime.
+
+This was an automated Doble Click entry; please verify each story against its sources.

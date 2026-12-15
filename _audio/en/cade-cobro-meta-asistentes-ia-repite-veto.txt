@@ -1,0 +1,13 @@
+Brazil's competition authority opened a proceeding against Meta over the way it treats rival artificial intelligence assistants on WhatsApp.
+
+The agency is called the Administrative Council for Economic Defense, known as CADE. On December eleventh, its General Superintendency opened an administrative proceeding against WhatsApp and against Facebook's Brazilian subsidiary, over signs of abuse of a dominant position. The investigation had begun in December 2025, following complaints from the companies Luzia and Zapia.
+
+That same day, CADE issued an infraction notice. According to the agency, Meta created a fee for artificial intelligence providers that reproduced the effects of a ban that a preventive measure had already suspended.
+
+Outside Brazil, the rule is moving forward. According to the founder of the Instinct assistant, quoted by TechCrunch, that service leaves WhatsApp starting December fourteenth, except in Europe, Brazil and Turkey. A Meta spokesperson told Infobae that WhatsApp's interface for businesses does not allow general-purpose assistants.
+
+Why does it matter? As an interpretation, an assistant that depends on WhatsApp to reach its users needs that interface, and Meta decides who gets in and at what price. That is why what CADE decides about that fee could set how much it costs to distribute an assistant through that channel in Brazil. For now these are only signs, and Meta has not yet presented its defense.
+
+What we don't know yet is what arguments and evidence the company will present, whether the General Superintendency will recommend convicting it or closing the case, and what CADE's Tribunal will then decide.
+
+This was an automated Doble Click entry; please verify each story against its sources.
