@@ -1,0 +1,13 @@
+A Russian operation used at least twelve accounts of Claude, Anthropic's assistant, to deceptively lure recruits into the war in Ukraine. That is according to a report Anthropic itself published on December fifteenth.
+
+The offers targeted people looking for work in countries such as Zimbabwe, the Democratic Republic of the Congo and Ecuador. They promised jobs away from combat, a one-time payment of about fifteen thousand dollars and a salary of about two thousand five hundred dollars a month. According to the records the company reviewed, that one-time payment was never going to be honored and the recruits would end up at the front. Behind it were at least fifty-two people, operating out of a Moscow software company used as a front.
+
+In September, about one hundred ninety people entered the process. At least sixty-one applied for visas, at least fifteen reached Russia and one ended up enlisted. Meta and OpenAI also dismantled parts of the same network.
+
+It is worth keeping in mind: all of these figures come from the companies that detected the operation, and so far no external verification is known.
+
+Anthropic says it created its own process to detect this kind of deceptive recruitment and that it shared indicators with other platforms and with government authorities. Our interpretation is that, because the network used several platforms at once, stopping it depends on those signals circulating between companies and governments.
+
+It remains to be seen in which other Latin American countries the ads circulated, because from the region the reports name only Ecuador. It is also unknown what the authorities that received the indicators will do.
+
+This was an automated Doble Click entry; please verify each story against its sources.
