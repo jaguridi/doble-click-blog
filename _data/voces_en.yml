@@ -338,6 +338,10 @@ modelo-openai-rinde-menos-seguridad:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
   guion: "cf5d90ad302c"
+multas-facturacion-global-proyecto-ia-brasil:
+  voz: "Matilda (United States)"
+  motor: "ElevenLabs"
+  guion: "a8027ce9431c"
 nvidia-investiga-relacion-huang-posible-espia-china:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
