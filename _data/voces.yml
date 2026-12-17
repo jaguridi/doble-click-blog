@@ -485,6 +485,9 @@ modelo-openai-rinde-menos-seguridad:
 modelos-salieron-del-laboratorio-atacaron-sistemas-reales:
   voz: "Gonzalo (Colombia)"
   motor: "Microsoft Azure"
+multas-facturacion-global-proyecto-ia-brasil:
+  voz: "Cristian (Chile)"
+  motor: "ElevenLabs"
 mundial-2026-mayor-despliegue-ia-latam:
   voz: "Lorenzo (Chile)"
   motor: "Microsoft Azure"
