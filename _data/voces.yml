@@ -710,3 +710,6 @@ veto-anthropic-dia-2-amazon-g7-evian:
 veto-ia-entreabre-sin-america-latina:
   voz: "Lorenzo (Chile)"
   motor: "Microsoft Azure"
+waico-aprueba-finanzas-antes-voto-brasil:
+  voz: "Virginia (Colombia)"
+  motor: "ElevenLabs"
