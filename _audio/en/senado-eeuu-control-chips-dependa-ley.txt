@@ -1,0 +1,13 @@
+The United States Senate unanimously passed, on December twentieth, a package of five bills to control the export of artificial intelligence chips.
+
+What is known about its content comes from statements by the senators who sponsored it, not from the legal text. According to Senator Jim Banks, one of the bills extends for at least eighteen months the ban on exporting the most advanced chips to the so-called countries of concern. It also requires an individual license for each sale and writes into law the rule known as H two hundred, from January of this year.
+
+According to Senator Tom Cotton, another bill requires controlled chips leaving the country to carry mechanisms such as verification of their location. And according to Senator Andy Kim, a third aims to discourage the theft of capabilities from the labs that develop the most advanced models.
+
+What changes? Our interpretation is that, if the House of Representatives passes it, requirements that today depend on government rules would be written into law. Exporters such as Nvidia and their distributors in Southeast Asia would have to comply with them, and the Department of Commerce could no longer relax them on its own.
+
+What is missing is precisely that step. Brian Mast, chairman of the House Foreign Affairs Committee, said he expects to vote on it on Monday. It is a forecast, not a fact. We also don't know yet what scope the part on the theft of capabilities will have.
+
+In Brazil, meanwhile, the data protection authority set a deadline for large platforms, including those based on artificial intelligence. Before March first, 2027, they must publish a transparency report.
+
+This was an automated Doble Click entry; please verify each story against its sources.
