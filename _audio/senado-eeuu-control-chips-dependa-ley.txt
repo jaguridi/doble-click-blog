@@ -1,0 +1,13 @@
+El Senado de Estados Unidos aprobó por unanimidad, el veinte de diciembre, un paquete de cinco proyectos para controlar la exportación de chips de inteligencia artificial.
+
+Lo que se sabe de su contenido viene de comunicados de los senadores que lo impulsaron, no del texto legal. Según el senador Jim Banks, una de las piezas extiende por al menos dieciocho meses la prohibición de exportar los chips más avanzados a los llamados países de interés. También exige una licencia individual para cada venta y fija en ley la regla conocida como H doscientos, de enero de este año.
+
+Según el senador Tom Cotton, otra pieza exige que los chips controlados que salen del país traigan mecanismos como la verificación de su ubicación. Y según el senador Andy Kim, una tercera apunta a desalentar que se roben capacidades de los laboratorios que desarrollan los modelos más avanzados.
+
+¿Qué cambia? Nuestra interpretación es que, si la Cámara de Representantes lo aprueba, exigencias que hoy dependen de reglas del gobierno quedarían escritas en una ley. Exportadores como Nvidia y sus distribuidores en el sudeste asiático tendrían que cumplirlas, y el Departamento de Comercio ya no podría relajarlas por su cuenta.
+
+Lo que falta es justamente ese paso. Brian Mast, presidente de la Comisión de Asuntos Exteriores de la Cámara, dijo que espera votarlo el lunes. Es un pronóstico, no un hecho. También falta saber qué alcance tendrá la parte sobre el robo de capacidades.
+
+En Brasil, en tanto, la autoridad de protección de datos fijó un plazo para las grandes plataformas, incluidas las basadas en inteligencia artificial. Antes del uno de marzo de dos mil veintisiete deben publicar un informe de transparencia.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
