@@ -641,6 +641,9 @@ respuestas-chatbots-brasil-recomendaron-candidatos:
 santo-domingo-cumbre-abre-veto-colombia:
   voz: "Salomé (Colombia)"
   motor: "Microsoft Azure"
+senado-eeuu-control-chips-dependa-ley:
+  voz: "Cristian (Chile)"
+  motor: "ElevenLabs"
 sin-amenaza-inmediata-nsa-pide-migrar-cifrado-poscuantico:
   voz: "Catalina (Chile)"
   motor: "ElevenLabs"
