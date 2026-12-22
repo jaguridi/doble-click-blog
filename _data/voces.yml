@@ -557,6 +557,9 @@ openai-escribe-reglas-contar-sus-fallas:
 openai-frena-modelo-riesgo-cibernetico-regla-propia:
   voz: "Cristian (Chile)"
   motor: "ElevenLabs"
+openai-gpt-ada-solo-socios-elegidos:
+  voz: "Andrés (Colombia)"
+  motor: "ElevenLabs"
 openai-gpt-jailbreaks-seguridad-doble-estandar:
   voz: "Lorenzo (Chile)"
   motor: "Microsoft Azure"
