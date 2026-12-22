@@ -1,0 +1,13 @@
+On December twenty-first, OpenAI presented a program called Voyager. Through it, the company gives its GPT-Ada model to a small group of companies and research centers, chosen by the company itself according to the use each one will make of it.
+
+The data come from the program's page, that is, from the company itself. There OpenAI says that nine out of ten processor core designs made by GPT-Ada met all three criteria of its evaluation. It also states that agents of the model improved the performance of another of its models by more than thirty percent in its programming tool.
+
+The same page classifies GPT-Ada under its internal risk framework. According to OpenAI, the model reaches the critical level in cybersecurity and the high level in biological, chemical and self-improvement capabilities. The partners it names are AMD, Shopify, Higgsfield, Epic Games and Diode Computers.
+
+What changes? Our interpretation is that competition for these capabilities could stop depending on budget. A company outside the initial group could not buy access: it would first need OpenAI to approve its case.
+
+What we don't know yet is when and at what price any customer will be able to use the model. The page gives no date for general access and no price.
+
+In other news, the United States House of Representatives passed the chip export package by a vote of three hundred thirty-one to zero. It now goes to the president. And in Brazil, the Chamber of Deputies did not vote on the artificial intelligence legal framework. According to the outlet Teletime, the rapporteur agreed to move the vote to February 2027.
+
+This was an automated Doble Click entry; please verify each story against its sources.
