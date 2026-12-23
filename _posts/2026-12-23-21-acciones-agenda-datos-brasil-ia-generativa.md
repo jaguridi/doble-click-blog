@@ -44,7 +44,7 @@ El efecto más inmediato recae sobre los proveedores de compañía virtual. Sus 
 
 ## También hoy
 
-- **[OpenAI informa 41 pausas al entrenar sus modelos más avanzados](https://openai.com/index/openai-safety-cases-update)**: según la empresa, 33 de las ocurridas entre septiembre y noviembre se debieron a fallas de monitoreo u otros controles. Publicó además un caso de seguridad editado de su modelo interno IM2.
+- **[OpenAI informa al menos 41 pausas al entrenar sus modelos más avanzados](https://openai.com/index/openai-safety-cases-update)**: según la empresa, 33 de las ocurridas entre septiembre y noviembre se debieron a fallas de monitoreo u otros controles. Publicó además un caso de seguridad editado de su modelo interno IM2.
 - **[Anthropic dice que su OSS Scanner envió 85.077 reportes de vulnerabilidades](https://www.anthropic.com/research/oss-scanner-dec-2026)**: según la empresa, los mantenedores de 594 proyectos de código abierto parcharon 21.337 problemas reportados. Son cifras propias.
 - **[Epoch AI calcula una brecha de 11,2 meses entre modelos abiertos de portátil y los de frontera](https://epoch.ai/data-insights/laptop-open-models-eci-gap)**: mide desde enero de 2024 modelos que corren en un MacBook Pro de 48 GB, frente a los más avanzados del momento.
 - **[El colgante de IA de Friend costará 999 dólares al mes](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)**: ahora navega y compra por el usuario, según TechCrunch. Su fundador dice que la inferencia de un usuario activo cuesta entre 500 y 900 dólares mensuales.
@@ -64,3 +64,5 @@ El CADE, la autoridad de competencia de Brasil, suspendió el 12 de enero de 202
 ---
 
 *Próximo hito: 1 de enero de 2028, empieza a regir en Colombia el IVA de 5% a la nube, si se sanciona la ley.*
+
+<small>**Fe de erratas (23 de diciembre de 2026).** La versión original decía que OpenAI informó 41 pausas; lo correcto es al menos 41, según [OpenAI](https://openai.com/index/openai-safety-cases-update).</small>
