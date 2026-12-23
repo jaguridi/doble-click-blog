@@ -662,6 +662,11 @@ a.fuentes-uso-nombre:hover{ color:var(--tono); border-bottom-color:var(--tono); 
 .reportar[open] summary::before{ content:"▾ "; }
 .reportar summary:hover{ color:var(--tono); }
 .reportar-nota{ color:var(--ink-soft); font-size:.98rem; line-height:1.55; margin:.9rem 0 .2rem; max-width:34rem; text-wrap:pretty; }
+.reportar-nota a{
+  color:var(--accent-text); text-decoration:none;
+  border-bottom:1px solid color-mix(in srgb, var(--accent-text) 35%, transparent);
+}
+.reportar-nota a:hover{ border-bottom-color:var(--accent-text); }
 
 /* sugerir una fuente */
 .sugerir{ margin:3.2rem 0 1rem; padding-top:1.8rem; border-top:2px solid var(--accent-text); }
