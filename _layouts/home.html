@@ -7,8 +7,8 @@ layout: default
   <h1 class="hero-title">Doble Click<span class="cursor" aria-hidden="true"></span></h1>
   <div class="hero-intro">{{ content }}</div>
   {%- comment -%}
-  Acá se publican dos cosas y conviene decirlo al entrar: el diario y la lectura de
-  los lunes y jueves. No es un bloque promocional —son dos líneas de aclaración editorial, con
+  Acá se publican dos cosas y conviene decirlo al entrar: el diario y la
+  Doble Lectura. No es un bloque promocional —son dos líneas de aclaración editorial, con
   su cadencia por delante—, y va dentro del hero para que la línea de abajo cierre
   las tres cosas (título, intro y qué sale) como un solo bloque.
   {%- endcomment -%}
@@ -18,7 +18,7 @@ layout: default
       <p class="linea-texto"><strong>Doble Click.</strong> {{ t.portada.linea_diario }}</p>
     </li>
     <li class="linea">
-      <p class="linea-kicker">{{ t.portada.lunes_y_jueves }}</p>
+      <p class="linea-kicker">{{ t.portada.cadencia_lectura }}</p>
       <p class="linea-texto"><strong>Doble Lectura.</strong> {{ t.portada.linea_lectura }} <a href="{{ t.url.lecturas | relative_url }}">{{ t.portada.ver_lecturas }}</a></p>
     </li>
   </ul>

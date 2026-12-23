@@ -7,9 +7,13 @@ de erratas al pie. Parámetro: include.tipo = "entrada" | "lectura".
 Desde una traducción, el reporte lleva `lang=en` y la URL en inglés; el slug es el mismo
 del original. La corrección se hace en el español (el original) y de ahí pasa a la
 traducción: ver _tools/traduccion_en.md. Requiere idioma.html antes.
+
+El formulario se muestra solo con `reportes_formulario: true` en _config.yml. Si no, el
+mismo plegable explica cómo avisar por correo.
 {%- endcomment -%}
 <details class="reportar">
   <summary>{{ t.reportar.resumen }}</summary>
+  {%- if site.reportes_formulario %}
   <p class="reportar-nota">{{ t.reportar.nota }}</p>
   <form class="sub-form sug-form" action="{{ site.newsletter_endpoint }}" method="post" target="report-sink">
     <input type="hidden" name="action" value="report_error">
@@ -39,4 +43,7 @@ traducción: ver _tools/traduccion_en.md. Requiere idioma.html antes.
   <iframe name="report-sink" title="{{ t.reportar.iframe }}" style="display:none"></iframe>
   <p class="sub-ok" role="status" aria-live="polite" hidden>{{ t.reportar.ok }}</p>
   <p class="sub-note">{{ t.reportar.nota_correo }}</p>
+  {%- else %}
+  <p class="reportar-nota">{{ t.reportar.sin_formulario }}</p>
+  {%- endif %}
 </details>
