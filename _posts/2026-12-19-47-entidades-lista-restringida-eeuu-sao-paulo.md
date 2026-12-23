@@ -56,7 +56,7 @@ Un distribuidor en Brasil que quiera venderle a esa filial equipos o programas c
 
 En Brasil, el marco legal de IA (PL 2.338/2023) figura como sexto punto de la sesión extraordinaria de la Cámara del lunes 21 de diciembre, según la [pauta oficial](https://dadosabertos.camara.leg.br/api/v2/eventos/85802/pauta). Es una votación prevista. Los líderes la pasaron del jueves 17 a esa fecha, según [Teletime](https://teletime.com.br/19/12/2026/congresso-fecha-2026-com-intensidade-e-ia-na-berlinda/).
 
-En Uruguay, el [centro de datos de Google en Canelones](https://blog.google/intl/es-419/actualizaciones-de-producto/en-la-nube/centro-de-datos-en-canelones-uruguay-operacional/) ya opera, anunció la empresa el 17 de diciembre. Es el segundo de Google en América Latina, después de Quilicura. Según [TeleSemana], la inversión es de 850 millones de dólares(https://www.telesemana.com/blog/2026/12/18/google-inaugura-en-uruguay-su-segundo-data-center-de-america-latina-y-fortalece-su-infraestructura-regional/).
+En Uruguay, el [centro de datos de Google en Canelones](https://blog.google/intl/es-419/actualizaciones-de-producto/en-la-nube/centro-de-datos-en-canelones-uruguay-operacional/) ya opera, anunció la empresa el 17 de diciembre. Es el segundo de Google en América Latina, después de Quilicura. Según [TeleSemana](https://www.telesemana.com/blog/2026/12/18/google-inaugura-en-uruguay-su-segundo-data-center-de-america-latina-y-fortalece-su-infraestructura-regional/), la inversión es de 850 millones de dólares.
 
 ## Lanzamientos
 

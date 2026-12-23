@@ -32,7 +32,7 @@ fuentes:
     url: "https://blog.google/intl/es-419/actualizaciones-de-producto/en-la-nube/centro-de-datos-en-canelones-uruguay-operacional/"
     tipo: empresarial
     nivel: 4
-hash_original: "73db053da4c5"
+hash_original: "1a05713b03c3"
 ---
 
 ## In 60 seconds
@@ -57,7 +57,7 @@ A distributor in Brazil that wants to sell that subsidiary equipment or software
 
 In Brazil, the AI legal framework (PL 2.338/2023) is listed as the sixth item of the Chamber's extraordinary session on Monday, December 21, according to the [official agenda](https://dadosabertos.camara.leg.br/api/v2/eventos/85802/pauta). It is a scheduled vote. Party leaders moved it from Thursday, December 17 to that date, according to [Teletime](https://teletime.com.br/19/12/2026/congresso-fecha-2026-com-intensidade-e-ia-na-berlinda/).
 
-In Uruguay, [Google's data center in Canelones](https://blog.google/intl/es-419/actualizaciones-de-producto/en-la-nube/centro-de-datos-en-canelones-uruguay-operacional/) is now operating, the company announced on December 17. It is Google's second in Latin America, after Quilicura. According to [TeleSemana], the investment is $850 million(https://www.telesemana.com/blog/2026/12/18/google-inaugura-en-uruguay-su-segundo-data-center-de-america-latina-y-fortalece-su-infraestructura-regional/).
+In Uruguay, [Google's data center in Canelones](https://blog.google/intl/es-419/actualizaciones-de-producto/en-la-nube/centro-de-datos-en-canelones-uruguay-operacional/) is now operating, the company announced on December 17. It is Google's second in Latin America, after Quilicura. According to [TeleSemana](https://www.telesemana.com/blog/2026/12/18/google-inaugura-en-uruguay-su-segundo-data-center-de-america-latina-y-fortalece-su-infraestructura-regional/), the investment is $850 million.
 
 ## Launches
 

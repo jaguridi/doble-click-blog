@@ -34,6 +34,12 @@ baseurl: ""
 # Si rehaces el deploy del Apps Script, actualiza la URL acá: es el único lugar.
 newsletter_endpoint: "https://script.google.com/macros/s/AKfycbxIaD55gHoo-HfgP9jf9vV3JGEgCxMqvyRCVZN9PBFrgfqp-EoSx-H07Tpzal2R40Gjcg/exec"
 
+# Formulario "¿Viste un error?" al pie de cada entrada y lectura. Solo funciona si el Apps
+# Script desplegado atiende action=report_error, y el que está en línea todavía no.
+# Mientras tanto, el pie explica cómo avisar por correo. Al desplegar el script nuevo:
+# pasar a true y actualizar "Cómo se corrige un error" en about.md y en/about.md.
+reportes_formulario: false
+
 # Publicar también posts con fecha "en el futuro". La routine a veces le pone al post
 # una hora adelantada (huso horario); igual queremos que salga el día que se genera.
 future: true
