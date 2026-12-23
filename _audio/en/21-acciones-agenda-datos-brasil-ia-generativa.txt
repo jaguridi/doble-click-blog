@@ -1,0 +1,13 @@
+The Brazilian agency that oversees the use of personal data, known as the ANPD, approved its work agenda for 2027 and 2028. It consists of twenty-one actions, published on December twenty-second in Brazil's Official Gazette.
+
+Several of them touch on generative artificial intelligence. According to the annex to the resolution, a decree from this year already requires those who use chatbots and virtual companion assistants to be transparent with minors. They must also assess the risk of their algorithms. One of the actions seeks to create the framework for meeting those requirements, with safe-design rules. Another will analyze what safeguards can be required against the creation of intimate content with artificial intelligence.
+
+There is also an action on so-called legitimate interest, a legal basis for using personal data when training generative artificial intelligence models. What the agency decides could affect any company that trains models with information about people in Brazil. That is our interpretation, not something the resolution says.
+
+Why does it matter? Because Brazil's general artificial intelligence bill still has not been voted on in the Chamber of Deputies. In the meantime, some of the requirements on chatbots could arrive first through the data regulator.
+
+What we don't know yet is in what order and on what schedule each action will move forward, and what scope the rules the agency finally approves will have.
+
+In other news, Colombia's Congress passed a law that will charge a consumption tax on the cloud and on certain software licenses. It will be five percent starting in 2028. According to the specialized outlet DPL News, the president's signature is still pending.
+
+This was an automated Doble Click entry; please verify each story against its sources.
