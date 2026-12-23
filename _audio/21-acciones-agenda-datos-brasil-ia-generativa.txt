@@ -1,0 +1,13 @@
+La agencia brasileña que vigila el uso de datos personales, conocida como ANPD, aprobó su agenda de trabajo para dos mil veintisiete y dos mil veintiocho. Son veintiuna acciones, publicadas el veintidós de diciembre en el Diario Oficial de Brasil.
+
+Varias tocan la inteligencia artificial generativa. Según el anexo de la resolución, un decreto de este año ya obliga a quienes usan chatbots y asistentes de compañía virtual a ser transparentes con los menores. También deben evaluar el riesgo de sus algoritmos. Una de las acciones busca crear el marco para cumplir esas exigencias, con reglas de diseño seguro. Otra analizará qué salvaguardas pueden exigirse contra la creación de contenido íntimo con inteligencia artificial.
+
+Hay además una acción sobre el llamado legítimo interés, una base legal para usar datos personales al entrenar modelos de inteligencia artificial generativa. Lo que defina la agencia podría afectar a cualquier empresa que entrene modelos con información de personas en Brasil. Esa es una lectura nuestra, no algo que diga la resolución.
+
+¿Por qué importa? Porque el proyecto de ley general de inteligencia artificial de Brasil sigue sin votación en la Cámara de Diputados. Mientras tanto, parte de las exigencias a los chatbots podría llegar primero por la vía del regulador de datos.
+
+Lo que falta saber es en qué orden y con qué calendario avanzará cada acción, y qué alcance tendrán las reglas que finalmente apruebe la agencia.
+
+En otras noticias, el Congreso de Colombia aprobó una ley que cobrará impuesto al consumo a la nube y a ciertas licencias de software. Será de un cinco por ciento desde dos mil veintiocho. Según el medio especializado DPL News, todavía falta la firma presidencial.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
