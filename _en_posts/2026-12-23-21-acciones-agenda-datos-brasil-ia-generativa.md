@@ -28,7 +28,7 @@ fuentes:
     url: "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
     tipo: prensa
     nivel: 3
-hash_original: "c23b21d8c737"
+hash_original: "8805000d771e"
 ---
 
 ## In 60 seconds
@@ -45,7 +45,7 @@ The most immediate effect falls on virtual companion providers. Their obligation
 
 ## Also today
 
-- **[OpenAI reports 41 pauses while training its most advanced models](https://openai.com/index/openai-safety-cases-update)**: according to the company, 33 of those that occurred between September and November were due to monitoring failures or other controls. It also published a redacted safety case for its internal model IM2.
+- **[OpenAI reports at least 41 pauses while training its most advanced models](https://openai.com/index/openai-safety-cases-update)**: according to the company, 33 of those that occurred between September and November were due to monitoring failures or other controls. It also published a redacted safety case for its internal model IM2.
 - **[Anthropic says its OSS Scanner sent 85,077 vulnerability reports](https://www.anthropic.com/research/oss-scanner-dec-2026)**: according to the company, maintainers of 594 open-source projects patched 21,337 reported problems. These are the company's own figures.
 - **[Epoch AI calculates an 11.2-month gap between laptop open models and frontier models](https://epoch.ai/data-insights/laptop-open-models-eci-gap)**: since January 2024 it has measured models that run on a 48 GB MacBook Pro against the most advanced models of the moment.
 - **[Friend's AI pendant will cost $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)**: it now browses and shops for the user, according to TechCrunch. Its founder says inference for an active user costs between $500 and $900 a month.
@@ -65,3 +65,5 @@ CADE, Brazil's competition authority, suspended Meta's ban on rival AI assistant
 ---
 
 *Next milestone: January 1, 2028, Colombia's 5% VAT on the cloud takes effect, if the law is signed.*
+
+<small>**Correction (December 23, 2026).** The original version said that OpenAI reported 41 pauses; the correct figure is at least 41, according to [OpenAI](https://openai.com/index/openai-safety-cases-update).</small>
