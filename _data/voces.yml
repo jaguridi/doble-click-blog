@@ -11,6 +11,9 @@
 200-blancos-11-dias-agentes-ia-cancillerias:
   voz: "Cristian (Chile)"
   motor: "ElevenLabs"
+21-acciones-agenda-datos-brasil-ia-generativa:
+  voz: "Catalina (Chile)"
+  motor: "ElevenLabs"
 44-trabajadores-encuestados-bce-usa-ia-semana:
   voz: "Andrés (Colombia)"
   motor: "ElevenLabs"
