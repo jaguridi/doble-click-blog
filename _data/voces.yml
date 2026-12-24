@@ -56,6 +56,9 @@ algoritmos-claude-no-amenazan-estandares-nist:
 alibaba-veta-claude-code-ia-bloques:
   voz: "Lorenzo (Chile)"
   motor: "Microsoft Azure"
+altman-regulador-federal-inspeccionar-openai:
+  voz: "Virginia (Colombia)"
+  motor: "ElevenLabs"
 amazon-central-gas-propia-data-center-texas:
   voz: "Andrés (Colombia)"
   motor: "ElevenLabs"
