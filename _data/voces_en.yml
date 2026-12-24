@@ -58,6 +58,10 @@ algoritmos-claude-no-amenazan-estandares-nist:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
   guion: "74c80f0a2a9e"
+altman-regulador-federal-inspeccionar-openai:
+  voz: "Eric (United States)"
+  motor: "ElevenLabs"
+  guion: "4225f149250c"
 anthropic-avisa-inversionistas-ia-podria-acelerar-ia:
   voz: "Eric (United States)"
   motor: "ElevenLabs"
