@@ -1,0 +1,13 @@
+Sam Altman, OpenAI's chief executive, proposed on December twenty-third creating a federal agency in the United States to oversee the most advanced artificial intelligence. He did it in a post on the social network X, with five principles. It is not a bill: it is a company's proposal.
+
+According to Altman, the agency would have two tasks: protect people from serious harm and ensure that the benefits reach many. It would deal only with the handful of companies building the most powerful systems, and only with the systems capable of causing catastrophic harm. It would set common capability limits. To exceed them, each company would have to submit a safety case, that is, a documented argument that its system will not cause that harm. And it could inspect development inside those companies.
+
+Altman prefers a national framework to different laws in each state. He also says OpenAI has already slowed, on its own, the pace at which its models improve. That is a company claim, without external verification.
+
+Our interpretation: if the idea moves forward, a public body could back or reject these labs' safety cases. For now, though, it is only a social media post.
+
+What we don't know yet is whether any member of Congress turns it into a bill, and how it would be defined which systems can cause catastrophic harm.
+
+In other news, the White House asked its agencies to apply existing laws to artificial intelligence, without new rules. And in Brazil, the data protection authority published the results of its first regulatory testing space, with three companies.
+
+This was an automated Doble Click entry; please verify each story against its sources.
