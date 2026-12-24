@@ -1,0 +1,13 @@
+Sam Altman, director ejecutivo de OpenAI, propuso el veintitrés de diciembre crear en Estados Unidos una agencia federal para vigilar la inteligencia artificial más avanzada. Lo hizo en una publicación en la red social X, con cinco principios. No es un proyecto de ley: es la propuesta de una empresa.
+
+Según Altman, la agencia tendría dos tareas: proteger a las personas de daños graves y asegurar que los beneficios lleguen a muchos. Se ocuparía solo del puñado de empresas que construyen los sistemas más potentes, y solo de los sistemas capaces de causar daños catastróficos. Fijaría límites comunes de capacidad. Para superarlos, cada empresa tendría que presentar un caso de seguridad, es decir, un argumento documentado de que su sistema no causará esos daños. Y podría inspeccionar el desarrollo dentro de esas compañías.
+
+Altman prefiere un marco nacional antes que leyes distintas en cada estado. También afirma que OpenAI ya frenó por su cuenta el ritmo de mejora de sus modelos. Esa es una afirmación de la empresa, sin verificación externa.
+
+Nuestra interpretación: si la idea prospera, un organismo público podría respaldar o negar los casos de seguridad de estos laboratorios. Por ahora, eso sí, es solo un mensaje en una red social.
+
+Lo que falta saber es si algún congresista la convierte en un proyecto de ley, y cómo se definiría qué sistemas pueden causar daños catastróficos.
+
+En otras noticias, la Casa Blanca pidió a sus agencias aplicar las leyes vigentes a la inteligencia artificial, sin normas nuevas. Y en Brasil, la autoridad de protección de datos publicó los resultados de su primer espacio de pruebas regulatorio, con tres empresas.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
