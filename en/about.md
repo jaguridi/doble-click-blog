@@ -27,7 +27,7 @@ The newest post may take a few hours to appear in English: until then, it is onl
 
 ## Which sources we follow
 
-We look at a wide range of sources, some every day and others in a weekly sweep: **frontier AI labs**, **universities and research centers in Latin America**, the region's **ministries and regulators**, **multilateral bodies** and standards, model **safety and evaluation** teams, **analysis and industry**, the **Latin American press** and **curated research**.
+We look at a wide range of sources, most of them every day and some once a week: **frontier AI labs**, the region's **governments, congresses and regulators**, the **Latin American press**, outlets and bodies that follow AI in **health, education and work**, **research centers** in Latin America, **multilateral bodies**, **civil society**, model **safety and evaluation** teams and **specialized journalism**.
 
 **[See the list of sources →](/en/sources/)**
 

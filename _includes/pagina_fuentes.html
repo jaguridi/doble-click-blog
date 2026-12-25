@@ -35,7 +35,7 @@ _data/fuentes.yml: en inglés usa los campos `_en` y, si falta alguno, cae al es
   <p class="fuentes-desc">{{ _c_desc }}</p>
   <ul class="fuentes-list">
     {% for f in cat.fuentes %}
-    <li><a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.nombre }}</a></li>
+    <li><a href="{{ f.url }}" target="_blank" rel="noopener">{% if _lang == 'en' %}{{ f.nombre_en | default: f.nombre }}{% else %}{{ f.nombre }}{% endif %}</a></li>
     {% endfor %}
   </ul>
 </section>

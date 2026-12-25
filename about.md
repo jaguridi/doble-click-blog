@@ -25,7 +25,7 @@ Hay además una **[edición en inglés](/en/)**: cada entrada y cada Doble Lectu
 
 ## Qué fuentes revisamos
 
-Miramos un conjunto amplio de fuentes, algunas cada día y otras en un barrido semanal: los **laboratorios de IA frontera**, **universidades y centros de investigación de América Latina**, **ministerios y reguladores** de la región, **organismos multilaterales** y estándares, equipos de **seguridad y evaluación** de modelos, **análisis e industria**, **prensa latinoamericana** e **investigación con curaduría**.
+Miramos un conjunto amplio de fuentes, la mayoría todos los días y algunas una vez por semana: los **laboratorios de IA frontera**, **gobiernos, congresos y reguladores** de la región, la **prensa latinoamericana**, medios y organismos que siguen la IA en **salud, educación y trabajo**, **centros de investigación** de América Latina, **organismos multilaterales**, **sociedad civil**, equipos de **seguridad y evaluación** de modelos y **periodismo especializado**.
 
 **[Ver la lista de fuentes →](/fuentes/)**
 
