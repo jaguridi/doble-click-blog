@@ -354,6 +354,10 @@ modelo-openai-rinde-menos-seguridad:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
   guion: "cf5d90ad302c"
+modelos-ia-ceden-paciente-rechaza-consejo-medico:
+  voz: "Matilda (United States)"
+  motor: "ElevenLabs"
+  guion: "732f54fb2937"
 multas-facturacion-global-proyecto-ia-brasil:
   voz: "Matilda (United States)"
   motor: "ElevenLabs"
