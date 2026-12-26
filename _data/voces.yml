@@ -422,6 +422,9 @@ indices-preparacion-ia-bid:
 inundacion-agentica-servicios-publicos:
   voz: "Virginia (Colombia)"
   motor: "ElevenLabs"
+juez-amsterdam-prohibe-vender-gafas-camara-meta:
+  voz: "Andrés (Colombia)"
+  motor: "ElevenLabs"
 justicia-electoral-brasil-suma-peritos-contenidos-ia:
   voz: "Catalina (Chile)"
   motor: "ElevenLabs"
