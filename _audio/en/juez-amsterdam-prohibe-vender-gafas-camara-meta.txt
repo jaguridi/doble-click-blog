@@ -1,0 +1,11 @@
+Hi, this is Doble Click.
+
+On December twenty-fourth, a judge at the Amsterdam court banned Meta from selling its camera glasses in the Netherlands. The order takes effect immediately. It also bars the company from processing recordings of people who live in the country and from using them to train artificial intelligence models.
+
+The judge settled two urgent lawsuits. One was filed by the Offlimits and Firewall foundations. The other, by the Dutch consumers' association. According to the court itself, the glasses' discreet design and the low effectiveness of the light that warns when they are recording make it easy to film other people without their noticing. The court added that Meta did not explain on which legal basis, among those required by the European data protection regulation, it processes those recordings. The claims against Luxottica, the frame manufacturer, were rejected as unfounded.
+
+The core point of the ruling is who answers for the privacy of the person being filmed. The court accepts that each user is responsible for what they record. Even so, it requires Meta to provide effective protections for the people who appear in those videos. This is our interpretation: if that standard survives the appeal, other manufacturers of camera-equipped devices could have to prove that their warnings work before selling in that country.
+
+What we don't know yet is how that appeal will end. According to Dutch public television, Meta announced that it will appeal. Meanwhile, starting January eighteenth, two thousand twenty-seven, each day of noncompliance will cost it one hundred thousand euros, up to a maximum of ten million.
+
+This was an automated Doble Click entry; please verify each story against its sources.
