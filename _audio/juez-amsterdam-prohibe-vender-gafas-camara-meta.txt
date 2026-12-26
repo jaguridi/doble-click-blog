@@ -1,0 +1,11 @@
+Hola, esto es Doble Click.
+
+El veinticuatro de diciembre, un juez del tribunal de Ámsterdam prohibió que Meta venda sus gafas con cámara en Países Bajos. La orden rige de inmediato. También le prohíbe procesar grabaciones de personas que viven en el país y usarlas para entrenar modelos de inteligencia artificial.
+
+El juez resolvió dos demandas urgentes. Una la presentaron las fundaciones Offlimits y Firewall. La otra, la asociación neerlandesa de consumidores. Según el propio tribunal, el diseño discreto de las gafas y la poca eficacia de la luz que avisa cuando graban facilitan filmar a otras personas sin que lo noten. El tribunal agregó que Meta no explicó con qué base legal, de las que exige la norma europea de protección de datos, procesa esas grabaciones. Las demandas contra Luxottica, fabricante de monturas, fueron rechazadas por falta de fundamento.
+
+El punto central del fallo es quién responde por la privacidad de quien aparece filmado. El tribunal acepta que cada usuario responde por lo que graba. Aun así, exige a Meta protecciones eficaces para quienes aparecen en esos videos. Esta es nuestra interpretación: si ese criterio resiste la apelación, otros fabricantes de dispositivos con cámara podrían tener que demostrar que sus avisos funcionan antes de vender en ese país.
+
+Lo que falta saber es cómo terminará esa apelación. Según la televisión pública neerlandesa, Meta anunció que apelará. Mientras tanto, desde el dieciocho de enero de dos mil veintisiete, cada día de incumplimiento le costará cien mil euros, con un máximo de diez millones.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
