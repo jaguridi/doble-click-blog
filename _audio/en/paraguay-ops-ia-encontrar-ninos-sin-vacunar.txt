@@ -1,0 +1,11 @@
+Paraguay is preparing an artificial intelligence tool to find the children who still have not received the measles vaccine.
+
+Paraguay's Ministry of Public Health and Social Welfare reported on December twenty-seventh that its immunization program received a technical mission. It worked from December fourteenth to sixteenth. It was made up of specialists from the Pan American Health Organization and epidemiologists from the US Centers for Disease Control and Prevention. They visited health services in Paraguarí and in the Central department to assess where to test the tool.
+
+According to the ministry, the system will cross-reference vaccination records, epidemiological surveillance, population data, geography, mobility and climate. With that, it will look for neighborhoods, especially urban and peri-urban ones, where children with no doses at all or with incomplete schedules are most likely to be found. The stated goal is to reduce the risk of measles outbreaks. It is part of a regional project of the Pan American Health Organization.
+
+Now, a reading of Doble Click's own. The ministry presents the tool as a complement to its electronic vaccination registry. If that registry has gaps in some neighborhood, the model could see it as low-risk precisely because it is missing data. Measuring the quality of the registry in the pilot areas first could prevent that blind spot.
+
+What we don't know yet: which areas will be pilots, when the tool will start being used and under what rules families' data will be shared.
+
+This was an automated Doble Click entry; please verify each story against its sources.
