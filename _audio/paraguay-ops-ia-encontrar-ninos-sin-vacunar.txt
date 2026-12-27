@@ -1,0 +1,11 @@
+Paraguay prepara una herramienta de inteligencia artificial para encontrar a los niños que todavía no reciben la vacuna contra el sarampión.
+
+El Ministerio de Salud Pública y Bienestar Social de Paraguay informó el veintisiete de diciembre que su programa de inmunizaciones recibió una misión técnica. Trabajó del catorce al dieciséis de diciembre. La integraron especialistas de la Organización Panamericana de la Salud y epidemiólogos de los Centros para el Control y la Prevención de Enfermedades de Estados Unidos. Visitaron servicios de salud en Paraguarí y en el departamento Central para evaluar dónde probar la herramienta.
+
+Según el ministerio, el sistema cruzará registros de vacunación, vigilancia epidemiológica, datos de población, geografía, movilidad y clima. Con eso buscará barrios, sobre todo urbanos y periurbanos, donde es más probable hallar niños sin ninguna dosis o con esquemas incompletos. El objetivo declarado es reducir el riesgo de brotes de sarampión. Es parte de un proyecto regional de la Organización Panamericana de la Salud.
+
+Ahora, una lectura propia de Doble Click. El ministerio presenta la herramienta como complemento de su registro electrónico de vacunación. Si ese registro tiene huecos en algún barrio, el modelo podría verlo como de bajo riesgo justamente porque le faltan datos. Medir primero la calidad del registro en las zonas piloto podría evitar ese punto ciego.
+
+Lo que falta saber: qué zonas serán piloto, cuándo empezará a usarse la herramienta y con qué reglas se compartirán los datos de las familias.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
