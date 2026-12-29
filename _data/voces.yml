@@ -215,6 +215,9 @@ chile-ia-pago-contenido-entrenamiento:
 chile-pais-de-pruebas-ia:
   voz: "Catalina (Chile)"
   motor: "Microsoft Azure"
+china-abre-debate-ley-ia-81-articulos:
+  voz: "Cristian (Chile)"
+  motor: "ElevenLabs"
 china-propone-controlar-exportacion-grandes-modelos-ia:
   voz: "Virginia (Colombia)"
   motor: "ElevenLabs"
