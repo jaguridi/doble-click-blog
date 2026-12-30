@@ -1,0 +1,13 @@
+Chile's Social Security Institute, known as I P S, reported on December twenty-eighth that it had issued an internal resolution. From now on, all of its data science and artificial intelligence projects will have to undergo a mandatory ethical evaluation.
+
+The rule, signed by national director Juan José Cárcamo, covers projects that the Institute develops, acquires or implements. Its teams will have to apply four tools, as appropriate, created by the public innovation lab at Universidad Adolfo Ibáñez. They are used to formulate projects, assess their algorithmic impact, measure bias and fairness, and prepare a transparency sheet.
+
+According to the Institute itself, the signing fulfills a commitment made in 2025 within the Algoritmos Éticos project, funded by Chile's public research agency. The Institute already uses predictive models to identify people at risk of not collecting the Universal Guaranteed Pension.
+
+Why does it matter? This is our reading, not an announced fact. The requirement includes the systems the Institute buys. So companies that sell it artificial intelligence could have to deliver the impact assessment and the transparency sheet as a requirement in tenders. Also, since it is an internal resolution, it does not depend on the artificial intelligence law that the Chilean Senate is processing.
+
+What we don't know yet is how the rule will be applied in the Institute's upcoming purchases, and whether other public agencies in Chile will issue similar resolutions.
+
+In other news, a committee of Brazil's Chamber of Deputies approved a criminal bill. It punishes the unauthorized production of sexual content with artificial intelligence with two to six years in prison. It still has to go through the full Chamber and the Senate.
+
+This was an automated Doble Click entry; please verify each story against its sources.
