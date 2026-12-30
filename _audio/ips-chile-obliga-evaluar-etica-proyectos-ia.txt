@@ -1,0 +1,13 @@
+El Instituto de Previsión Social de Chile, conocido como I P S, informó el veintiocho de diciembre que dictó una resolución interna. Desde ahora, todos sus proyectos de ciencia de datos e inteligencia artificial deberán pasar por una evaluación ética obligatoria.
+
+La regla, firmada por el director nacional Juan José Cárcamo, alcanza a los proyectos que el Instituto desarrolle, adquiera o implemente. Sus equipos deberán aplicar, según corresponda, cuatro herramientas creadas por el laboratorio de innovación pública de la Universidad Adolfo Ibáñez. Sirven para formular proyectos, evaluar su impacto algorítmico, medir sesgos y equidad, y preparar una ficha de transparencia.
+
+Según el propio Instituto, la firma cumple un compromiso asumido en 2025 dentro del proyecto Algoritmos Éticos, financiado por la agencia pública chilena de investigación. El Instituto ya usa modelos predictivos para identificar a personas en riesgo de no cobrar la Pensión Garantizada Universal.
+
+¿Por qué importa? Esta es una lectura nuestra, no un hecho anunciado. La obligación incluye los sistemas que el Instituto compre. Por eso, las empresas que le vendan inteligencia artificial podrían tener que entregar la evaluación de impacto y la ficha de transparencia como requisito en las licitaciones. Además, al ser una resolución interna, no depende de la ley de inteligencia artificial que tramita el Senado chileno.
+
+Lo que falta saber es cómo se aplicará la regla en las próximas compras del Instituto, y si otros servicios públicos de Chile dictarán resoluciones parecidas.
+
+En otras noticias, una comisión de la Cámara de Diputados de Brasil aprobó un proyecto penal. Castiga con dos a seis años de reclusión la producción no autorizada de contenido sexual con inteligencia artificial. Todavía debe pasar por el plenario y por el Senado.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
