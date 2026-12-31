@@ -1,0 +1,15 @@
+Cinco agencias del gobierno de Estados Unidos publicaron el treinta de diciembre una lista de algoritmos de cifrado que deben reemplazarse con urgencia. Entre ellas están la Agencia de Seguridad Nacional y el instituto que fija los estándares federales de cifrado.
+
+Según la declaración, descubrimientos matemáticos de laboratorios estadounidenses de inteligencia artificial, los que desarrollan los modelos más capaces, ponen en riesgo parte de la criptografía de clave pública. Es la que permite cifrar una conexión o firmar un documento sin compartir antes un secreto.
+
+La lista tiene cuatro familias. Tres deben mitigarse de inmediato: el algoritmo de firma digital conocido como DSA, grupos antiguos del método Diffie-Hellman y la criptografía de curvas elípticas basada en emparejamientos. La cuarta, de migración acelerada, reúne varias curvas elípticas de uso común, como la llamada P doscientos cincuenta y seis.
+
+Las agencias dicen que su evaluación no cambió desde su primera advertencia, del dos de diciembre, que no veía una amenaza inmediata y generalizada.
+
+Nuestra interpretación es que la lista podría cambiar el trabajo de los equipos de seguridad de empresas y servicios públicos. Antes tenían una urgencia general; ahora tienen nombres que pueden buscar en sus propios sistemas. El texto también fija un orden: primero los activos de alto valor, y la prioridad considera si un sistema está abierto a internet o es interno.
+
+Queda por saber qué laboratorios hicieron los hallazgos y qué alcanzan exactamente. La declaración no los nombra ni fija fechas para terminar la migración.
+
+En Chile, además, el Poder Judicial publicó el acta de la Corte Suprema que regula el uso de inteligencia artificial en los tribunales. Prohíbe autorizar sistemas que reemplacen la valoración de la prueba o la decisión de quien juzga.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
