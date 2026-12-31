@@ -1,0 +1,15 @@
+Five United States government agencies published on December thirtieth a list of encryption algorithms that must be replaced urgently. Among them are the National Security Agency and the institute that sets the federal encryption standards.
+
+According to the statement, mathematical discoveries by U.S. artificial intelligence labs, the ones that develop the most capable models, put part of public-key cryptography at risk. It is the kind that makes it possible to encrypt a connection or sign a document without first sharing a secret.
+
+The list has four families. Three must be mitigated immediately: the digital signature algorithm known as DSA, old groups of the Diffie-Hellman method, and pairing-based elliptic curve cryptography. The fourth, for accelerated migration, includes several commonly used elliptic curves, such as the one called P two fifty-six.
+
+The agencies say their assessment has not changed since their first warning, on December second, which saw no immediate and widespread threat.
+
+Our interpretation is that the list could change the work of security teams at companies and public services. Before, they had a general sense of urgency; now they have names they can look for in their own systems. The text also sets an order: high-value assets first, and the priority takes into account whether a system is exposed to the internet or is internal.
+
+What we don't know yet is which labs made the findings and exactly what they reach. The statement does not name them or set dates for completing the migration.
+
+In Chile, meanwhile, the Judiciary published the Supreme Court act that regulates the use of artificial intelligence in the courts. It prohibits authorizing systems that replace the weighing of evidence or the decision of the judge.
+
+This was an automated Doble Click entry; please verify each story against its sources.
