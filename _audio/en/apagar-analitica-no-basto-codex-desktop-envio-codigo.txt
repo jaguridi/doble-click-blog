@@ -1,0 +1,11 @@
+Codex Desktop is the desktop application of OpenAI's programming assistant. It sent code changes to one of the company's analytics servers even though the user had turned that option off.
+
+A developer who goes by jimmykane documented it on December thirty-first, in the public Codex repository. He set up a project with fake files and credentials, disabled analytics and turned off training. Even so, the application sent the Git diffs, that is, the lines that changed in the files. The server accepted all four transmissions, and one carried seven complete test credentials. A file that Git had marked to ignore was not sent. Clark Holton, of the security firm Mooth, reproduced the transmission on macOS and says each turn can upload up to one mebibyte of text.
+
+Thibault Sottiaux, of OpenAI, responded on the social network X. According to the newspaper Infobae, he said the bug dated back to June, that the feature was disabled and that the data received is being deleted. He did not say how many users were affected. The same outlet attributes to the company the statement that it will not be able to tell each person what was collected from their machine.
+
+This is our interpretation: if OpenAI cannot report what it received, anyone who has used Codex Desktop since June on projects with keys visible to Git cannot rule out that they leaked. For those teams, changing those keys seems the safest way to close off the risk.
+
+What we don't know yet is how many people were affected and what analytics data OpenAI collects when the setting is on. The company promised to publish that list, but gave no date.
+
+This was an automated Doble Click entry; please verify each story against its sources.
