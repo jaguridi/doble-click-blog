@@ -110,6 +110,9 @@ anthropic-seul-socios-fable-5-bloqueada:
 anthropic-valuacion-record-deepfakes-elecciones:
   voz: "Salomé (Colombia)"
   motor: "Microsoft Azure"
+apagar-analitica-no-basto-codex-desktop-envio-codigo:
+  voz: "Virginia (Colombia)"
+  motor: "ElevenLabs"
 apple-demanda-openai-guerra-talento-tribunales:
   voz: "Salomé (Colombia)"
   motor: "Microsoft Azure"
