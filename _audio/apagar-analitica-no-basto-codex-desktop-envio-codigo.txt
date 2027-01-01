@@ -1,0 +1,11 @@
+Codex Desktop es la aplicación de escritorio del asistente de programación de OpenAI. Envió cambios de código a un servidor de analítica de la empresa aunque el usuario había apagado esa opción.
+
+Lo documentó el treinta y uno de diciembre un desarrollador que firma como jimmykane, en el repositorio público de Codex. Preparó un proyecto con archivos y credenciales falsas, desactivó la analítica y apagó el entrenamiento. Aun así, la aplicación mandó las diferencias de Git, es decir, las líneas que cambiaron en los archivos. El servidor aceptó los cuatro envíos, y uno llevaba siete credenciales de prueba completas. Un archivo que Git tenía marcado para ignorar no salió. Clark Holton, de la firma de seguridad Mooth, reprodujo el envío en macOS y afirma que cada turno puede subir hasta un mebibyte de texto.
+
+Thibault Sottiaux, de OpenAI, respondió en la red X. Según el diario Infobae, dijo que el error venía de junio, que la función se desactivó y que los datos recibidos se están borrando. No dijo cuántos usuarios fueron afectados. El mismo medio atribuye a la empresa que no podrá decir a cada persona qué se recogió de su equipo.
+
+Esta es nuestra interpretación: si OpenAI no puede informar qué recibió, quien usó Codex Desktop desde junio en proyectos con claves visibles para Git no puede descartar que hayan salido. Para esos equipos, cambiar esas claves parece la manera más segura de cerrar el riesgo.
+
+Lo que falta saber es cuántas personas fueron afectadas y qué datos de analítica recoge OpenAI cuando el ajuste está activado. La empresa prometió publicar esa lista, pero no dio fecha.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
