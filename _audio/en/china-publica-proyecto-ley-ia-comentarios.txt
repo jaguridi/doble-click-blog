@@ -1,0 +1,13 @@
+China published the text of its draft artificial intelligence law and opened it to public comment.
+
+On December thirty-first, the National People's Congress, China's parliament, posted the draft on its consultation site. Comments will be accepted until January twenty-ninth. The text had passed its first reading on December twenty-eighth, when only an official summary was known.
+
+According to the parliament's own explanatory note, the draft has six chapters and eighty-one articles. It creates a category called key artificial intelligence, with the highest safety obligations. And it allows authorities to shut down systems, suspend functions and limit user access in the event of serious incidents.
+
+The British newspaper The Guardian adds that the law would apply to any artificial intelligence offered or used in China. It requires preventing extreme risks, such as a model escaping human control or launching cyberattacks on its own. But, according to the same newspaper, it relies on each company's self-assessment and does not require independent testing. That testing was called for in September by a letter promoted by Finland and initially signed by leaders of twenty-two countries.
+
+Our interpretation is that the weight falls on two decisions the consultation can still affect: which systems fall into the most demanding category, and who certifies that they are safe. A foreign company with services in China could use this month to ask for more precise criteria.
+
+What we don't know yet is which models will fall within that category, and whether the second reading will change how their safety is verified. The next milestone is January twenty-ninth, when the consultation closes.
+
+This was an automated Doble Click entry; please verify each story against its sources.
