@@ -1,0 +1,13 @@
+China publicó el texto de su proyecto de ley de inteligencia artificial y lo abrió a comentarios del público.
+
+El treinta y uno de diciembre, la Asamblea Popular Nacional, el parlamento chino, subió el proyecto a su sitio de consultas. Los comentarios se reciben hasta el veintinueve de enero. El texto había pasado la primera lectura el veintiocho de diciembre, cuando solo se conocía un resumen oficial.
+
+Según la nota explicativa del propio parlamento, el proyecto tiene seis capítulos y ochenta y un artículos. Crea una categoría llamada inteligencia artificial clave, con las obligaciones de seguridad más altas. Y permite a las autoridades interrumpir sistemas, suspender funciones y limitar el acceso de usuarios ante incidentes graves.
+
+El diario británico The Guardian agrega que la ley se aplicaría a toda inteligencia artificial ofrecida o usada en China. Exige prevenir riesgos extremos, como que un modelo escape del control humano o lance ciberataques por su cuenta. Pero, según el mismo diario, se apoya en la autoevaluación de cada empresa y no exige pruebas independientes. Esas pruebas las pidió en septiembre una carta impulsada por Finlandia y firmada al inicio por líderes de veintidós países.
+
+Nuestra interpretación es que el peso queda en dos decisiones que la consulta todavía puede tocar: qué sistemas entran en la categoría más exigente y quién certifica que son seguros. Una empresa extranjera con servicios en China podría usar este mes para pedir criterios más precisos.
+
+Falta saber qué modelos quedarán dentro de esa categoría y si la segunda lectura cambiará la forma de verificar su seguridad. El próximo hito es el veintinueve de enero, cuando cierra la consulta.
+
+Esto fue una entrada automática de Doble Click; conviene verificar cada noticia en sus fuentes.
